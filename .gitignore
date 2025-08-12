@@ -1,0 +1,58 @@
+## =========================
+## .NET / Visual Studio / Rider
+## =========================
+
+# 构建输出目录
+bin/
+obj/
+[Bb]uild/
+[Bb]uilds/
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# 运行时文件
+*.dll
+*.exe
+*.pdb
+*.mdb
+
+# VS 临时文件
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+.vs/
+
+# Rider / JetBrains
+.idea/
+*.iml
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# 测试结果
+TestResults/
+*.VisualState.xml
+*.coverage
+*.coveragexml
+
+# 备份文件
+*.bak
+*.tmp
+*.temp
+~$*
+
+# 日志
+*.log
+
+# 发布文件夹
+publish/
+AppPackages/

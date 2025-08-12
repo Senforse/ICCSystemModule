@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35017.193
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZHJT.ICCSystem.ServiceModule", "ZHJT.ICCSystem.ServiceModule\ZHJT.ICCSystem.ServiceModule.csproj", "{983015D6-4882-4DC2-B131-67AB9C616BEE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZHJT.ICCSystem.Base", "..\..\Common\ZHJT.ICCSystem.Base\ZHJT.ICCSystem.Base.csproj", "{62ED96D6-8FBC-478F-BEE6-8BBC161317C2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{983015D6-4882-4DC2-B131-67AB9C616BEE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{983015D6-4882-4DC2-B131-67AB9C616BEE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{983015D6-4882-4DC2-B131-67AB9C616BEE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{983015D6-4882-4DC2-B131-67AB9C616BEE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{62ED96D6-8FBC-478F-BEE6-8BBC161317C2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{62ED96D6-8FBC-478F-BEE6-8BBC161317C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{62ED96D6-8FBC-478F-BEE6-8BBC161317C2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{62ED96D6-8FBC-478F-BEE6-8BBC161317C2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {091918FA-16EF-4BF6-A80E-444192B07717}
+	EndGlobalSection
+EndGlobal
